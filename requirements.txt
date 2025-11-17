@@ -1,0 +1,35 @@
+# ------------------------
+# Core Web Framework
+# ------------------------
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+pydantic   # Pydantic v1 for FastAPI compatibility
+
+# ------------------------
+# Vector Search + NLP Stack
+# ------------------------
+faiss-cpu      # CPU build; use faiss-gpu if needed
+langchain
+numpy
+tqdm
+langchain-text-splitters
+
+# ------------------------
+# OpenAI + LLM Integration
+# ------------------------
+
+ollama
+openai
+requests
+python-dotenv
+streamlit
+
+
+# ------------------------
+# Document Parsing
+# ------------------------
+PyPDF2
+
+
